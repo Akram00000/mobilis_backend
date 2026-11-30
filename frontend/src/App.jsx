@@ -45,39 +45,6 @@ import ErrorPage from "./pages/ErrorPage";
 import PlanningPage from "./pages/planing/PlanningPage";
 
 function App() {
-  // In App.jsx
-
-  // Admin token
-  const adminToken =
-    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6IkFkbWluIFVzZXIiLCJlbWFpbCI6ImFkbWluQGV4YW1wbGUuY29tIiwicm9sZSI6ImFkbWluIiwicGVybWlzc2lvbnMiOlsiYWxsIl0sImV4cCI6MTc0ODI5ODMzNH0.XdofdzSYDIj8282xGROPhL_1A34UDfX3VHpeVEkOBQA";
-
-  // Manager token
-  const managerToken =
-    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6Ik1hbmFnZXIgVXNlciIsImVtYWlsIjoibWFuYWdlckBleGFtcGxlLmNvbSIsInJvbGUiOiJtYW5hZ2VyIiwicGVybWlzc2lvbnMiOlsibWFuYWdlX2N2aSIsIm1hbmFnZV96b25lcyJdLCJleHAiOjE3NDgyOTgzMzR9.XdofdzSYDIj8282xGROPhL_1A34UDfX3VHpeVEkOBQA";
-
-  // Supervisor token
-  const supervisorToken =
-    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwibmFtZSI6IlN1cGVydmlzb3IgVXNlciIsImVtYWlsIjoic3VwZXJ2aXNvckBleGFtcGxlLmNvbSIsInJvbGUiOiJzdXBlcnZpc29yIiwicGVybWlzc2lvbnMiOlsidmlld19yZXBvcnRzIl0sImV4cCI6MTc0ODI5ODMzNH0.XdofdzSYDIj8282xGROPhL_1A34UDfX3VHpeVEkOBQA";
-
-  // Change this line to test different roles
-  // localStorage.setItem("token", adminToken); // Try with different tokens
-
-  // Update authState to match
-  // localStorage.setItem(
-  //   "authState",
-  //   JSON.stringify({
-  //     currentUser: {
-  //       id: "2",
-  //       name: "Manager User",
-  //       email: "manager@example.com",
-  //       role: "manager",
-  //       permissions: ["manage_cvi", "manage_zones"],
-  //     },
-  //     loading: false,
-  //     error: null,
-  //   })
-  // );
-
   return (
     <AlertProvider>
       <AuthProvider>
