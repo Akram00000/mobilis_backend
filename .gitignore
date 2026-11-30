@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.db
+.env
+node_modules/
+dist/
+*.log
+.DS_Store
+.vscode/
+.idea/
+staticfiles/
+.env.*.local

@@ -1,0 +1,19 @@
+Django==5.2
+djangorestframework==3.16.0
+djangorestframework-simplejwt==5.5.0
+whitenoise==6.8.2
+python-dotenv==1.0.1
+# zoning engine
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+geopandas==1.0.1
+shapely==2.1.0
+networkx==3.4.2
+scipy==1.14.1
+folium==0.19.5
+matplotlib==3.9.2
+gunicorn==23.0.0; sys_platform != "win32"
+psycopg2-binary==2.9.10; sys_platform != "win32"
+pytest==8.3.4
+pytest-django==4.9.0
